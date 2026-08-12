@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administrador de KPIs</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Administrador de KPIs</h1>
+        <p>Gestiona y controla tus indicadores de rendimiento</p>
+    </header>
+
+    <main>
+
+        <section id="dashboard">
+            <h2>Dashboard</h2>
+
+            <div class="resumen">
+                <div class="tarjeta">
+                    <h3>Total de KPIs</h3>
+                    <p id="totalKpis">0</p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>KPIs cumplidos</h3>
+                    <p id="kpisCumplidos">0</p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>KPIs pendientes</h3>
+                    <p id="kpisPendientes">0</p>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="agregar-kpi">
+
+            <h2>Agregar KPI</h2>
+
+            <form id="formularioKpi">
+
+                <label for="nombre">Nombre del KPI</label>
+                <input 
+                    type="text" 
+                    id="nombre" 
+                    placeholder="Ej: Ventas mensuales"
+                    required
+                >
+
+                <label for="meta">Meta</label>
+                <input 
+                    type="number" 
+                    id="meta" 
+                    placeholder="Ej: 100"
+                    required
+                >
+
+                <label for="valor">Valor actual</label>
+                <input 
+                    type="number" 
+                    id="valor" 
+                    placeholder="Ej: 85"
+                    required
+                >
+
+                <button type="submit">Agregar KPI</button>
+
+            </form>
+
+        </section>
+
+
+        <section id="lista-kpis">
+
+            <h2>KPIs registrados</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Meta</th>
+                        <th>Actual</th>
+                        <th>Cumplimiento</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tablaKpis">
+                    <!-- Los KPIs aparecerán aquí -->
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
